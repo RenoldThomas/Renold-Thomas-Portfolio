@@ -1,5 +1,5 @@
 # Renold Thomas Portfolio
-A modern, responsive personal portfolio website showcasing my projects, certifications, and professional experience as a Full Stack Developer.
+A modern, responsive personal portfolio website showcasing my experience, projects, education, skills, and certifications in full-stack software engineering, data pipelines, and machine learning.
 
 ## 🌟 Features
 
@@ -20,11 +20,23 @@ Visit the live portfolio: [Renold Thomas Portfolio](https://renoldthomas.github.
 - Professional introduction and call-to-action
 - Animated welcome section with profile picture and floating elements
 
+### Experience
+- **SAIC**: Software Developer Intern (Jul 2026 – Aug 2026)
+- **Steam Kidz Lab**: Lead Counselor (Jun 2024 – Aug 2025)
+- **Jetson**: Intern (Jun 2023 – Aug 2023)
+
 ### Projects
-- **[Best Neighborhood Analysis](https://renoldthomas.github.io/best-pittsburgh-neighborhood/)**: Data-driven analysis of Pittsburgh's best neighborhood based on safety, traffic, and amenities, using Python and Pandas
-- **[Autonomous Trading Simulator](https://renoldthomas.github.io/Multi-Agent-Autonomous-Trading-Simulator/)**: Multi-agent LLM system that simulates market analysis, risk assessment, and trade execution
-- **[Flight Trajectory Viewer](https://renoldthomas.github.io/flight-trajectory-viewer/)**: Flight replay on an interactive 3D globe with a synced engineering dashboard, built with TypeScript, React, and CesiumJS, plus a Python flight simulator
+- **[Flight Trajectory Viewer](https://renoldthomas.github.io/flight-trajectory-viewer/)** ([GitHub](https://github.com/RenoldThomas/flight-trajectory-viewer)): Full-stack simulation and 3D visualization app for running, live-streaming, and comparing flights, built with TypeScript, React, CesiumJS, Electron, Python, and FastAPI
+- **[Multi-Agent Autonomous Trading Simulator](https://renoldthomas.github.io/Multi-Agent-Autonomous-Trading-Simulator/)** ([GitHub](https://github.com/RenoldThomas/Multi-Agent-Autonomous-Trading-Simulator)): PPO agent implemented in PyTorch and trained in a custom Gymnasium order-book market against scripted strategies
+- **[Pittsburgh Neighborhood Analysis](https://renoldthomas.github.io/best-pittsburgh-neighborhood/)**: Ranking of Pittsburgh's 90 neighborhoods using open WPRDC datasets, built with Python, GeoPandas, and pandas; won Best Project out of 300+ students
 - **[Battleship Game](https://renoldthomas.github.io/Battleship-Game/)**: Two-player, pass-and-play version of the classic board game, built with React
+
+### Education
+- **University of Pittsburgh**: B.S. Computer Science, Minor in Economics (Expected May 2027)
+- **Thomas Jefferson High School for Science and Technology**: Advanced Diploma (2024)
+
+### Skills
+- Languages, Machine Learning & Data, Full-Stack, and Testing & Tools
 
 ### Certifications
 - Scientific Computing with Python (freeCodeCamp - Jun 2025)
@@ -67,7 +79,8 @@ Direct links to:
 
 ## 📱 Responsive Breakpoints
 
-- **Desktop and Tablet**: 769px and above
+- **Desktop**: 1101px and above
+- **Tablet**: 769px - 1100px (compact navbar)
 - **Mobile**: 481px - 768px
 - **Small Mobile**: 351px - 480px
 - **Extra Small Mobile**: 350px and below

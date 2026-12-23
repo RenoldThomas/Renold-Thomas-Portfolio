@@ -5,24 +5,30 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Renold Thomas Portfolio</title>
+    <meta name="description" content="Renold Thomas: full-stack software engineering, data pipelines and machine learning. Computer Science at the University of Pittsburgh, available June 2027.">
+    <meta name="theme-color" content="#0f0f23">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f0f23'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='16' fill='%23d4af37'%3ERT%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-    <input type="checkbox" id="mobile-menu" class="mobile-menu-checkbox">
+    <a href="#main" class="skip-link">Skip to content</a>
+    <input type="checkbox" id="mobile-menu" class="mobile-menu-checkbox" aria-label="Show navigation menu">
 
-    <nav id="navbar">
+    <nav id="navbar" aria-label="Main">
         <div class="nav-container">
-            <a href="#welcome-section" class="logo">RT</a>
+            <a href="#welcome-section" class="logo" aria-label="RT, back to top">RT</a>
             <div class="nav-links">
                 <a href="#welcome-section">About</a>
+                <a href="#experience">Experience</a>
                 <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
                 <a href="#certifications">Certifications</a>
                 <a href="#socials">Contact</a>
             </div>
-            <label for="mobile-menu" class="mobile-menu-toggle">
+            <label for="mobile-menu" class="mobile-menu-toggle" aria-hidden="true">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -30,14 +36,62 @@
         </div>
     </nav>
 
+    <main id="main" tabindex="-1">
     <section id="welcome-section">
         <div class="welcome-content">
             <div class="profile-picture">
-                <img src="Photoshoot.jpeg" alt="Renold Thomas Profile Picture">
+                <img src="Photoshoot.jpeg" alt="Renold Thomas" width="960" height="1280">
             </div>
             <h1>Hi, I'm Renold Thomas</h1>
-            <p class="welcome-subtitle">Full Stack Developer & Creative Problem Solver</p>
-            <a href="#projects" class="cta-button">View My Work</a>
+            <p class="welcome-subtitle">Full-Stack Software Engineering, Data Pipelines &amp; Machine Learning</p>
+            <p class="welcome-meta">Computer Science at the University of Pittsburgh | Northern Virginia | Available June
+                2027</p>
+            <div class="cta-group">
+                <a href="#projects" class="cta-button">View My Work</a>
+                <a href="#socials" class="cta-button cta-secondary">Get in Touch</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="experience" class="resume-section">
+        <div class="section-container">
+            <h2 class="section-title">Experience</h2>
+            <div class="resume-list">
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <h3>SAIC</h3>
+                        <span class="resume-date">Jul 2026 – Aug 2026</span>
+                    </div>
+                    <p class="resume-role">Software Developer Intern | Reston, VA</p>
+                    <ul>
+                        <li>Automated schema-metadata extraction from regulatory PDFs at <strong>95% field-match accuracy</strong> by building a Python (pdfplumber) pipeline with a 4-tier identity-resolution cascade.</li>
+                        <li>Replaced hand-maintained schemas for <strong>4 form types</strong> with hundreds of schedules each by designing a schema-generation and fan-out mapping system that turns PDF and CSV sources into validated, hierarchical JSON for downstream reporting platforms.</li>
+                        <li>Streamlined XBRL 2.1 regulatory filings by building a two-pass Python generator, integrated with Azure Cosmos DB, that converts financial data into spec-compliant XML.</li>
+                    </ul>
+                </div>
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <h3>Steam Kidz Lab</h3>
+                        <span class="resume-date">Jun 2024 – Aug 2025</span>
+                    </div>
+                    <p class="resume-role">Lead Counselor | Fairfax, VA</p>
+                    <ul>
+                        <li>Raised student engagement <strong>30%</strong> with hands-on programming modules and cut onboarding time <strong>50%</strong> across <strong>12+</strong> counselors by standardizing teaching practices.</li>
+                    </ul>
+                </div>
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <h3>Jetson</h3>
+                        <span class="resume-date">Jun 2023 – Aug 2023</span>
+                    </div>
+                    <p class="resume-role">Intern | Remote</p>
+                    <ul>
+                        <li>Improved mobile app UI responsiveness and stability by developing and testing new JavaScript features.</li>
+                        <li>Identified <strong>25+ critical issues</strong> by implementing QA pipelines, supporting a release cycle with <strong>5%</strong> higher daily active users and <strong>9%</strong> higher day-one retention.</li>
+                        <li>Prototyped beta features for user testing by collaborating with designers in agile sprints.</li>
+                    </ul>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -45,64 +99,156 @@
         <div class="section-container">
             <h2 class="section-title">Projects</h2>
             <div class="projects-grid">
-
                 <div class="project-tile">
-                    <a href="https://renoldthomas.github.io/best-pittsburgh-neighborhood/" target="_blank">
+                    <a href="https://renoldthomas.github.io/flight-trajectory-viewer/" target="_blank" rel="noopener">
                         <div class="project-image">
-                            <i class="fas fa-city"></i>
-                        </div>
-                        <div class="project-content">
-                            <h3>Best Neighborhood Analysis</h3>
-                            <p>Data-driven analysis project determining Pittsburgh's best neighborhood based on metrics
-                                like safety, traffic, and amenities. Utilizes Python and Pandas for statistical modeling
-                                and visualization.</p>
-                            <span class="project-link">View Project <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="project-tile">
-                    <a href="https://renoldthomas.github.io/Multi-Agent-Autonomous-Trading-Simulator/" target="_blank">
-                        <div class="project-image">
-                            <i class="fas fa-robot"></i>
-                        </div>
-                        <div class="project-content">
-                            <h3>Autonomous Trading Simulator</h3>
-                            <p>Financial trading system leveraging multi-agent LLM architectures. Simulates market
-                                analysis, risk assessment, and trade execution using specialized autonomous agents.</p>
-                            <span class="project-link">View Project <i class="fas fa-arrow-right"></i></span>
-                        </div>
-                    </a>
-                </div>
-
-                <div class="project-tile">
-                    <a href="https://renoldthomas.github.io/flight-trajectory-viewer/" target="_blank">
-                        <div class="project-image">
-                            <i class="fas fa-rocket"></i>
+                            <img src="assets/projects/flight-trajectory-viewer.webp" alt="Flight Trajectory Viewer showing a simulated sounding rocket arc over the US East Coast, with telemetry charts below" width="1200" height="675" loading="lazy">
                         </div>
                         <div class="project-content">
                             <h3>Flight Trajectory Viewer</h3>
-                            <p>Replays rocket, glider, and drone-style flights on an interactive 3D globe, with an
-                                engineering dashboard synced to playback. Built with TypeScript, React, and CesiumJS,
-                                plus a Python flight simulator.</p>
-                            <span class="project-link">View Project <i class="fas fa-arrow-right"></i></span>
+                            <p class="project-tech">TypeScript, React, CesiumJS, Electron, Python, FastAPI</p>
+                            <p>Full-stack simulation and 3D visualization app where users run, live-stream, and compare flights, including ensembles of up to 200 runs. Loads 1,000,000-sample files in 1.6 s and plays back at 120 fps (Apple M5), backed by 453 web unit tests and 95 service tests.</p>
+                            <span class="project-link">Live Demo <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/RenoldThomas/flight-trajectory-viewer" target="_blank" rel="noopener" class="project-repo" aria-label="GitHub: Flight Trajectory Viewer">
+                        <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                    </a>
+                </div>
+
+                <div class="project-tile">
+                    <a href="https://renoldthomas.github.io/Multi-Agent-Autonomous-Trading-Simulator/" target="_blank" rel="noopener">
+                        <div class="project-image">
+                            <img src="assets/projects/trading-simulator.webp" alt="Results table for the mean-reverting regime over 50 held-out seeds: the trained PPO agent averages +$1,426 final PnL, the market maker +$361 and random actions +$68" width="1200" height="675" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Multi-Agent Autonomous Trading Simulator</h3>
+                            <p class="project-tech">Python, PyTorch, Gymnasium, pandas</p>
+                            <p>PPO agent implemented in PyTorch and trained in a custom Gymnasium order-book market. Averaged +$1,426 PnL on 50 held-out seeds in a synthetic mean-reverting regime, vs. +$361 for a scripted market maker and +$68 for random actions.</p>
+                            <span class="project-link">View Demo <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+                        </div>
+                    </a>
+                    <a href="https://github.com/RenoldThomas/Multi-Agent-Autonomous-Trading-Simulator" target="_blank" rel="noopener" class="project-repo" aria-label="GitHub: Multi-Agent Autonomous Trading Simulator">
+                        <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                    </a>
+                </div>
+
+                <div class="project-tile">
+                    <a href="https://renoldthomas.github.io/best-pittsburgh-neighborhood/" target="_blank" rel="noopener">
+                        <div class="project-image">
+                            <img src="assets/projects/pittsburgh-neighborhoods.webp" alt="Table of the top-ranked Pittsburgh neighborhoods, led by New Homestead, Summer Hill and Swisshelm Park" width="1200" height="675" loading="lazy">
+                        </div>
+                        <div class="project-content">
+                            <h3>Pittsburgh Neighborhood Analysis</h3>
+                            <p class="project-tech">Python, GeoPandas, pandas, Jupyter</p>
+                            <p>Won Best Project out of 300+ students on a 3-person team that ranked Pittsburgh’s 90 neighborhoods using open WPRDC datasets. Scored safety from 340K+ police incident records spatially joined to neighborhood boundaries.</p>
+                            <span class="project-link">View Notebook <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                         </div>
                     </a>
                 </div>
 
                 <div class="project-tile">
-                    <a href="https://renoldthomas.github.io/Battleship-Game/" target="_blank">
+                    <a href="https://renoldthomas.github.io/Battleship-Game/" target="_blank" rel="noopener">
                         <div class="project-image">
-                            <i class="fas fa-ship"></i>
+                            <img src="assets/projects/battleship-game.webp" alt="Battleship game in progress, with the player’s ships on one grid and enemy waters on the other" width="1200" height="675" loading="lazy">
                         </div>
                         <div class="project-content">
                             <h3>Battleship Game</h3>
-                            <p>Two-player, pass-and-play version of the classic board game, built with React. Features
-                                custom ship placement with input validation, hit and sunk-ship tracking, and final
-                                scoring.</p>
-                            <span class="project-link">View Project <i class="fas fa-arrow-right"></i></span>
+                            <p class="project-tech">React</p>
+                            <p>Two-player, pass-and-play version of the classic board game. Features custom ship placement with input validation, hit and sunk-ship tracking, and final scoring.</p>
+                            <span class="project-link">View Project <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
                         </div>
                     </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="education" class="resume-section">
+        <div class="section-container">
+            <h2 class="section-title">Education</h2>
+            <div class="resume-list">
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <h3>University of Pittsburgh</h3>
+                        <span class="resume-date">Expected May 2027</span>
+                    </div>
+                    <p class="resume-role">B.S. Computer Science, Minor in Economics | GPA 3.93/4.0 | Pittsburgh, PA</p>
+                    <ul>
+                        <li><strong>Coursework:</strong> Algorithms &amp; Data Structures 1–2, Software Engineering, Web Application Programming, Systems Software, Formal Methods, Linear Algebra, Math Foundations of Machine Learning</li>
+                        <li><strong>Spring 2027:</strong> Intro to Machine Learning, Intro to Data Science, Software Quality Assurance, Capstone</li>
+                    </ul>
+                </div>
+                <div class="resume-card">
+                    <div class="resume-header">
+                        <h3>Thomas Jefferson High School for Science and Technology</h3>
+                        <span class="resume-date">2024</span>
+                    </div>
+                    <p class="resume-role">Advanced Diploma | Alexandria, VA</p>
+                    <ul>
+                        <li>Senior project: full-stack health web app (JavaScript, Node.js, SQL)</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="resume-section">
+        <div class="section-container">
+            <h2 class="section-title">Skills</h2>
+            <div class="skills-grid">
+                <div class="resume-card">
+                    <h3>Languages</h3>
+                    <ul class="skill-tags">
+                        <li>Python</li>
+                        <li>TypeScript</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>Java</li>
+                        <li>SQL</li>
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                    </ul>
+                </div>
+                <div class="resume-card">
+                    <h3>Machine Learning &amp; Data</h3>
+                    <ul class="skill-tags">
+                        <li>PyTorch</li>
+                        <li>Gymnasium</li>
+                        <li>Reinforcement Learning (PPO)</li>
+                        <li>pandas</li>
+                        <li>GeoPandas</li>
+                        <li>Matplotlib</li>
+                        <li>pdfplumber</li>
+                        <li>Jupyter</li>
+                    </ul>
+                </div>
+                <div class="resume-card">
+                    <h3>Full-Stack</h3>
+                    <ul class="skill-tags">
+                        <li>React</li>
+                        <li>Vite</li>
+                        <li>Zustand</li>
+                        <li>Electron</li>
+                        <li>CesiumJS (3D/WebGL)</li>
+                        <li>Node.js</li>
+                        <li>FastAPI</li>
+                        <li>REST APIs</li>
+                        <li>WebSockets</li>
+                        <li>Azure Cosmos DB</li>
+                    </ul>
+                </div>
+                <div class="resume-card">
+                    <h3>Testing &amp; Tools</h3>
+                    <ul class="skill-tags">
+                        <li>pytest</li>
+                        <li>Vitest</li>
+                        <li>Playwright</li>
+                        <li>React Testing Library</li>
+                        <li>GitHub Actions</li>
+                        <li>Git</li>
+                        <li>Azure DevOps</li>
+                        <li>Agile</li>
+                    </ul>
                 </div>
             </div>
         </div>
@@ -113,26 +259,26 @@
             <h2 class="section-title">Certifications</h2>
             <div class="certifications-grid">
                 <a href="https://freecodecamp.org/certification/renoldthomas/scientific-computing-with-python-v7"
-                    target="_blank" class="certification-card">
+                    target="_blank" rel="noopener" class="certification-card">
                     <div class="cert-icon">
-                        <i class="fa fa-free-code-camp"></i>
+                        <i class="fab fa-free-code-camp" aria-hidden="true"></i>
                     </div>
                     <h3>Scientific Computing with Python</h3>
                     <p>freeCodeCamp - 2025</p>
                 </a>
 
-                <a href="https://freecodecamp.org/certification/renoldthomas/responsive-web-design" target="_blank"
+                <a href="https://freecodecamp.org/certification/renoldthomas/responsive-web-design" target="_blank" rel="noopener"
                     class="certification-card">
                     <div class="cert-icon">
-                        <i class="fa fa-free-code-camp"></i>
+                        <i class="fab fa-free-code-camp" aria-hidden="true"></i>
                     </div>
                     <h3>Responsive Web Design</h3>
                     <p>freeCodeCamp - 2025</p>
                 </a>
                 <a href="https://www.freecodecamp.org/certification/renoldthomas/javascript-algorithms-and-data-structures-v8"
-                    target="_blank" class="certification-card">
+                    target="_blank" rel="noopener" class="certification-card">
                     <div class="cert-icon">
-                        <i class="fa fa-free-code-camp"></i>
+                        <i class="fab fa-free-code-camp" aria-hidden="true"></i>
                     </div>
                     <h3>JavaScript Algorithms and Data Structures</h3>
                     <p>freeCodeCamp - 2025</p>
@@ -143,26 +289,41 @@
 
     <section id="socials">
         <div class="section-container">
-            <h2 class="socials-title">Let's Connect</h2>
+            <h2 class="section-title">Let's Connect</h2>
             <div class="social-links">
-                <a id="profile-link" href="https://github.com/RenoldThomas" class="social-link github" target="_blank">
-                    <i class="fab fa-github"></i>
+                <a id="profile-link" href="https://github.com/RenoldThomas" class="social-link github" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener">
+                    <i class="fab fa-github" aria-hidden="true"></i>
                 </a>
-                <a href="https://www.linkedin.com/in/renoldthomas/" class="social-link linkedin" target="_blank">
-                    <i class="fab fa-linkedin-in"></i>
+                <a href="https://www.linkedin.com/in/renoldthomas/" class="social-link linkedin" aria-label="LinkedIn" title="LinkedIn" target="_blank" rel="noopener">
+                    <i class="fab fa-linkedin-in" aria-hidden="true"></i>
                 </a>
-                <a href="https://instagram.com/renoldthomass" class="social-link instagram" target="_blank">
-                    <i class="fab fa-instagram"></i>
+                <a href="https://instagram.com/renoldthomass" class="social-link instagram" aria-label="Instagram" title="Instagram" target="_blank" rel="noopener">
+                    <i class="fab fa-instagram" aria-hidden="true"></i>
                 </a>
-                <a href="mailto:renoldthomasp@gmail.com" class="social-link email">
-                    <i class="fas fa-envelope"></i>
+                <a href="mailto:renoldthomasp@gmail.com" class="social-link email" aria-label="Email" title="Email">
+                    <i class="fas fa-envelope" aria-hidden="true"></i>
                 </a>
-                <a href="tel:+15713069044" class="social-link phone">
-                    <i class="fas fa-phone"></i>
+                <a href="tel:+15713069044" class="social-link phone" aria-label="Phone" title="Phone">
+                    <i class="fas fa-phone" aria-hidden="true"></i>
                 </a>
             </div>
         </div>
     </section>
+    </main>
+
+    <script>
+        // Close the mobile menu after a section is chosen, or on Escape.
+        const menu = document.getElementById('mobile-menu');
+        document.querySelectorAll('#navbar a').forEach((link) => {
+            link.addEventListener('click', () => { menu.checked = false; });
+        });
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape' && menu.checked) {
+                menu.checked = false;
+                menu.focus();
+            }
+        });
+    </script>
 </body>
 
 </html>
