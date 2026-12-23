@@ -18,14 +18,13 @@ Visit the live portfolio: [Renold Thomas Portfolio](https://renoldthomas.github.
 
 ### About
 - Professional introduction and call-to-action
-- Animated welcome section with floating elements
+- Animated welcome section with profile picture and floating elements
 
 ### Projects
-Featured projects include:
-- **Brew Bliss**: Responsive coffee company landing page
-- **Feedback Survey**: Customer feedback form with various input types
-- **React.js Documentation**: Comprehensive technical documentation website
-- **Bruno Mars Tribute Page**: Visually appealing tribute page with responsive design
+- **[Best Neighborhood Analysis](https://renoldthomas.github.io/best-pittsburgh-neighborhood/)**: Data-driven analysis of Pittsburgh's best neighborhood based on safety, traffic, and amenities, using Python and Pandas
+- **[Autonomous Trading Simulator](https://renoldthomas.github.io/Multi-Agent-Autonomous-Trading-Simulator/)**: Multi-agent LLM system that simulates market analysis, risk assessment, and trade execution
+- **[Flight Trajectory Viewer](https://renoldthomas.github.io/flight-trajectory-viewer/)**: Flight replay on an interactive 3D globe with a synced engineering dashboard, built with TypeScript, React, and CesiumJS, plus a Python flight simulator
+- **[Battleship Game](https://renoldthomas.github.io/Battleship-Game/)**: Two-player, pass-and-play version of the classic board game, built with React
 
 ### Certifications
 - Scientific Computing with Python (freeCodeCamp - Jun 2025)
@@ -48,14 +47,13 @@ Direct links to:
   - Custom CSS variables
   - Smooth animations and transitions
   - Backdrop filters and modern effects
-  - Mobile-first responsive design
+  - Responsive media queries
 - **Font Awesome**: Icon library for social links and project icons
-- **Google Fonts**: Poppins font family for typography
 
 ## 🎨 Design Features
 
 - **Color Scheme**: Dark theme with royal blue and gold accents
-- **Typography**: Clean, modern Poppins font family
+- **Typography**: Poppins, with a sans-serif fallback
 - **Animations**: Smooth CSS animations including:
   - Fade-in effects
   - Floating animations
@@ -69,14 +67,14 @@ Direct links to:
 
 ## 📱 Responsive Breakpoints
 
-- **Desktop**: 1200px and above
-- **Tablet**: 768px - 1199px
-- **Mobile**: 480px - 767px
-- **Small Mobile**: 350px - 479px
+- **Desktop and Tablet**: 769px and above
+- **Mobile**: 481px - 768px
+- **Small Mobile**: 351px - 480px
+- **Extra Small Mobile**: 350px and below
 
 ## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
+This project is open source and available under the MIT License.
 
 ## 📞 Contact
 
@@ -91,5 +89,4 @@ This project is open source and available under the [MIT License](LICENSE).
 
 - freeCodeCamp for the excellent learning resources
 - Font Awesome for the beautiful icons
-- Google Fonts for the typography
 - The web development community for inspiration
